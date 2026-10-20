@@ -2516,7 +2516,7 @@ _Using a Higher-Level Spell Slot._ The Fire damage and the Radiant damage increa
 
 #### Flaming Sphere
 
-_Level 2 Conjuration (Druid, Sorcerer, Wizard)_
+_Level 2 Evocation (Druid, Sorcerer, Wizard)_
 
 **Casting Time:** Action
 **Range:** 60 feet
